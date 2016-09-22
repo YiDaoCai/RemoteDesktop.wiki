@@ -1,1 +1,1 @@
-2016.9.22@overright YiDaoCai
+2016 \copyright YiDaoCai
