@@ -1,1 +1,1 @@
-2016 \copyright YiDaoCai
+2016 copyright YiDaoCai
