@@ -1,6 +1,5 @@
 ## name:钟永发   
 1、What did I accomplished since the last Scrum?
-* 完成
 * 单向消息传输
 
 2、What will I do until the next Scrum?
@@ -12,7 +11,6 @@
 
 ##  name:佘耿东
 1、What did I accomplished since the last Scrum?
-* 完成
 * 无
 
 2、What will I do until the next Scrum?
@@ -24,7 +22,6 @@
 
 ##  name:王进琦
 1、What did I accomplished since the last Scrum?
-* 完成
 * WIKI中需求分级
 
 2、What will I do until the next Scrum?
@@ -35,7 +32,6 @@
 
 ### name:周娜
 1、What did I accomplished since the last Scrum?
-* 完成
 * 主界面页面
 
 2、What will I do until the next Scrum?
