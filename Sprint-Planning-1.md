@@ -1,6 +1,6 @@
 ## Developer：钟永发
 
-* goal：消息传输
+* goal：文件传输（一对一）
 * time：2 week
 
 ## Developer：佘耿东
