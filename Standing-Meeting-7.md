@@ -25,7 +25,7 @@
 
 ### name:王进琦
 1.What did i accomplished since the last Scrum?
-* 编写用户手册
+* 编写文档
   
 2.What will i do until the next Scrum?
 * 完善界面设计
