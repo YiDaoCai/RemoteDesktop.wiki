@@ -3,6 +3,7 @@
 
 ###Users Case
 ![](C:\Users\WZZ\Desktop)
+$wgAllowExternalImages = true;
 
 
 
