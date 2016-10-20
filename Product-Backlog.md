@@ -1,7 +1,6 @@
 ###User Stories
  此远程桌面监控系统主要用于学校教师与学生之间交互使用
 
-![](http://s4.sinaimg.cn/large/001MCgRbzy75JLOe8yD13&690)
 
 
 
