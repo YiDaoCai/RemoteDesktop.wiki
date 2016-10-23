@@ -31,6 +31,7 @@ This is a system-level project management tool can remotely monitor and control 
 ***
 
 [Scrum Meeting Week 3 佘耿东](http://pan.baidu.com/s/1bpywG0Z)<br>
+[Scrum Meeting Week 3 王进琦](http://pan.baidu.com/s/1qXWlRUchttp://pan.baidu.com/s/1qXWlRUc)
 
 ***
 
