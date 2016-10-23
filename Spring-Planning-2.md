@@ -1,19 +1,49 @@
-## Developer：钟永发
+## Sprint goal
 
-* goal：消息框，举手功能，代码迭代
-* time：2 week
+* List the US you will implement
 
-## Developer：佘耿东
+*     US1 - 消息发送
 
-* goal：屏幕监控
-* time：2 week
+*     US2 - 举手
 
-## Developer：王进琦
+## Label
 
-* goal：子界面设计
-* time：2 week
+*    实现教师端与学生端的消息发送功能和学生端想教师端发送举手的功能
 
-##Developer：周娜
+## Decompose each story into tasks
 
-* goal：文件传输列表（教师端）
-* time：2 week
+*  #US1
+
+*        #T1 - 消息框的设计与制定
+
+*        #T2 - 消息发送
+
+*  #US2
+
+*        #T3 – 学生端向教师端发送举手请求
+
+## Assign the tasks to dev
+
+*  #T1
+
+*      ○	Developer: 钟永发
+
+*      ○	Time: 3 week
+
+*  #T2
+
+*      ○	Developer: 钟永发
+
+*      ○	Time: 3 week
+
+*  #T3
+
+*      ○	Developer: 钟永发
+
+*      ○	Time: 3 week
+
+
+
+
+
+
