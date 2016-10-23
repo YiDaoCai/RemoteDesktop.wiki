@@ -2,9 +2,10 @@
  此远程桌面监控系统主要用于学校教师与学生之间交互使用
 
 
+### Users Case
+![](http://a1.qpic.cn/psb?/V112N0542OR4Pe/N*5YoWJ*aVQZZ7vaFApsFeUAps2rguBROqHFMHFMX7k!/b/dHcBAAAAAAAA&bo=BgLLAQAAAAADAOs!&rf=viewer_4)
 
-
-###需求分级
+###功能描述及优先级
 |序号|     任务   |用户 | 功能描述  |优先级| 执行人|
 |:---:|:----------:|:---:|:----:|:-----:|:-----:|
 |1|     举手   |学生端|学生端点击举手按钮，教师端得到反馈|2| 钟永发 |
