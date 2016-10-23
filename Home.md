@@ -25,3 +25,4 @@ This is a system-level project management tool can remotely monitor and control 
 # Sprint Planning
 
 # Scrums
+[Scrum Meeting Week 2 王进琦](http://pan.baidu.com/s/1nu9ruOh)
