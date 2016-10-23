@@ -27,29 +27,30 @@ This is a system-level project management tool can remotely monitor and control 
 # Scrums
 [Scrum Meeting Week 2 佘耿东](http://pan.baidu.com/s/1ctFbae)<br>
 [Scrum Meeting Week 2 王进琦](http://pan.baidu.com/s/1nu9ruOh)
-
+[Scrum Meeting Week 2 周娜](http://pan.baidu.com/s/1hrIVaQS)
 ***
 
 [Scrum Meeting Week 3 佘耿东](http://pan.baidu.com/s/1bpywG0Z)<br>
 [Scrum Meeting Week 3 王进琦](http://pan.baidu.com/s/1qXWlRUchttp://pan.baidu.com/s/1qXWlRUc)
-
+[Scrum Meeting Week 3 周娜](http://pan.baidu.com/s/1hswk9fu)
 ***
 
 
 [Scrum Meeting Week 4 佘耿东](http://pan.baidu.com/s/1ckR3Ka)<br>
+[Scrum Meeting Week 4 周娜](http://pan.baidu.com/s/1jHRE0QE)
 
 ***
 
 
 [Scrum Meeting Week 5 佘耿东](http://pan.baidu.com/s/1bpn7wqr)<br>
-
+[Scrum Meeting Week 5 周娜](http://pan.baidu.com/s/1miO2KjA)
 
 ***
 
 
 [Scrum Meeting Week 6 佘耿东](http://pan.baidu.com/s/1c23etMS)<br>
-
+[Scrum Meeting Week 6 周娜](http://pan.baidu.com/s/1kUMmEov)
 ***
 
 [Scrum Meeting Week 7 佘耿东](http://pan.baidu.com/s/1sl1rVZ3)<br>
-
+[Scrum Meeting Week 7 周娜](http://pan.baidu.com/s/1nvpULHv)
