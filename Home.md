@@ -1,5 +1,5 @@
 # APP NAME
-RemoteDesktop
+Remote Desktop
 # Team
 Team Members: <br>
 钟永发 andy1996@126.com <br>
@@ -15,3 +15,13 @@ developer ： every one of the team
 
 # Short description of the application
 This is a system-level project management tool can remotely monitor and control other computers.
+
+# Idea Proposal
+[Idea Proposal](https://github.com/YiDaoCai/RemoteDesktop/wiki/Idea-Proposal)
+
+# Product backlog
+[Product Backlog](https://github.com/YiDaoCai/RemoteDesktop/wiki/Product-Backlog)
+
+# Sprint Planning
+
+# Scrums
