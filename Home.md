@@ -10,7 +10,7 @@ Team Members: <br>
 scrum master：钟永发 <br>
 product owner ： 王进琦 <br>
 developer ： every one of the team
-![http://r.photo.store.qq.com/psb?/V10LUl7i0cE9fG/.mv4djy30VVsPh2aXZ43RkqzjXTm7GHVnc*Wqqrmmk0!/r/dHcBAAAAAAAA](小组成员)
+![https://github.com/lanjinglingiii/RemoteDesktop-1/blob/master/206702025903851578.jpg](小组成员)
 
 
 # Short description of the application
