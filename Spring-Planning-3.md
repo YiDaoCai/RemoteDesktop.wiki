@@ -28,7 +28,7 @@
 
 *  #T1
 
-*      ○	Developer: 钟永发
+*      ○	Developer: 钟永发、周娜
 
 *      ○	Time: 1 week
 
@@ -40,7 +40,7 @@
 
 *  #T3 客户端获取进程列表并把进程列表发送给服务端
 
-*      ○	Developer: 钟永发
+*      ○	Developer: 钟永发、周娜
 
 *      ○	Time: 1 week
 
