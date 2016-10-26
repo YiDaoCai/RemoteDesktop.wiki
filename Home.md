@@ -24,7 +24,7 @@ This is a system-level project management tool can remotely monitor and control 
 
 # Sprint Planning
 [Sprint Planning 1]()<br>
-[Sprint Planning 2]()<br>
+[Sprint Planning 2](https://github.com/YiDaoCai/RemoteDesktop/wiki/Spring-Planning-2)<br>
 [Sprint Planning 3]()<br>
 
 # Scrums
