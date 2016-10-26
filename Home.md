@@ -23,9 +23,9 @@ This is a system-level project management tool can remotely monitor and control 
 [Product Backlog](https://github.com/YiDaoCai/RemoteDesktop/wiki/Product-Backlog)
 
 # Sprint Planning
-[Sprint Planning 1]()<br>
+[Sprint Planning 1](https://github.com/YiDaoCai/RemoteDesktop/wiki/Sprint-Planning-1)<br>
 [Sprint Planning 2](https://github.com/YiDaoCai/RemoteDesktop/wiki/Spring-Planning-2)<br>
-[Sprint Planning 3]()<br>
+[Sprint Planning 3](https://github.com/YiDaoCai/RemoteDesktop/wiki/Spring-Planning-3)
 
 # Scrums
 [Scrum Meeting Week 2 佘耿东](http://pan.baidu.com/s/1ctFbae)<br>
