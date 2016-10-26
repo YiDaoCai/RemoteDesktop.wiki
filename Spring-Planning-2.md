@@ -26,7 +26,7 @@
 
 *  #T1
 
-*      ○	Developer: 钟永发
+*      ○	Developer: 周娜
 
 *      ○	Time: 3 week
 
