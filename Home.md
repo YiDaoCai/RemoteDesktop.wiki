@@ -28,7 +28,7 @@ This is a system-level project management tool can remotely monitor and control 
 [Sprint Planning 3](https://github.com/YiDaoCai/RemoteDesktop/wiki/Spring-Planning-3)
 
 # 架构图
-![架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)
+ [架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)
 # Scrums
 [Scrum Meeting Week 2 佘耿东](http://pan.baidu.com/s/1ctFbae)<br>
 [Scrum Meeting Week 2 王进琦](http://pan.baidu.com/s/1nu9ruOh)<br>
