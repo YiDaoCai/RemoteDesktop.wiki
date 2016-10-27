@@ -21,14 +21,16 @@ This is a system-level project management tool can remotely monitor and control 
 [Product Backlog](https://github.com/YiDaoCai/RemoteDesktop/wiki/Product-Backlog)
 
  
-
-# 架构图
- [架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)<br>
- [架构图02](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE2.jpg)
+          
 
 # Demo
 [第六周](https://github.com/YiDaoCai/RemoteDesktop/raw/master/Demo/YiDaoCaiDemoWeek6.zip) <br>
 [第七周](https://github.com/YiDaoCai/RemoteDesktop/blob/master/Demo/YiDaoCaiDemoWeek7.zip) <br>
 [第八周](http://pan.baidu.com/s/1hswkKLY)
+
+
+# 架构图
+ [架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)<br>
+ [架构图02](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE2.jpg)
 
 #用户手册 
