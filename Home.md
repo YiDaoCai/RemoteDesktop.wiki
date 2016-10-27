@@ -10,7 +10,7 @@ Team Members: <br>
 scrum master：钟永发 <br>
 product owner ： 王进琦 <br>
 developer ： every one of the team
-![https://raw.githubusercontent.com/lanjinglingiii/RemoteDesktop-1/master/206702025903851578.jpg](小组成员)
+ ![](https://raw.githubusercontent.com/lanjinglingiii/RemoteDesktop-1/master/206702025903851578.jpg)
 
 
 # Short description of the application
@@ -28,7 +28,7 @@ This is a system-level project management tool can remotely monitor and control 
 [Sprint Planning 3](https://github.com/YiDaoCai/RemoteDesktop/wiki/Spring-Planning-3)
 
 # 架构图
- [架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)
+ [架构图01](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE1.jpg)<br>
  [架构图02](https://raw.githubusercontent.com/YiDaoCai/RemoteDesktop/master/%E6%9E%B6%E6%9E%84%E5%9B%BE2.jpg)
 
 # Scrums
