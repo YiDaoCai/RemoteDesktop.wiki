@@ -16,9 +16,7 @@ developer ： every one of the team
 # Short description of the application
 This is a system-level project management tool can remotely monitor and control other computers.
 
-# Idea Proposal
-[Idea Proposal](https://github.com/YiDaoCai/RemoteDesktop/wiki/Idea-Proposal)
-
+ 
 # Product backlog
 [Product Backlog](https://github.com/YiDaoCai/RemoteDesktop/wiki/Product-Backlog)
 
