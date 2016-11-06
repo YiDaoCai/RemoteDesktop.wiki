@@ -33,3 +33,4 @@ This is a system-level project management tool can remotely monitor and control 
  [架构图](http://pan.baidu.com/s/1hseAyk0)
 
 #用户手册 
+[用户手册](http://pan.baidu.com/s/1mh5qwU8)
