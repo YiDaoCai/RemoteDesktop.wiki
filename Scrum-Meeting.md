@@ -44,7 +44,7 @@
 
 # Week 8<br>
 [Scrum Meeting Week 8 佘耿东](http://pan.baidu.com/s/1dFn32Rv)<br>
-[Scrum Meeting Week 8 王进琦](http://pan.baidu.com/s/1jIJNpWU)<br>
+[Scrum Meeting Week 8 王进琦](http://pan.baidu.com/s/1jHOruD4)
 [Scrum Meeting Week 8 周娜](http://pan.baidu.com/s/1hsbmbZI)<br>
 [Scrum Meeting Week 8 钟永发](http://pan.baidu.com/s/1eRNJyRw)<br>
 
