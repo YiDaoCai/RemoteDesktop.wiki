@@ -25,8 +25,9 @@ This is a system-level project management tool can remotely monitor and control 
 
 # Demo
 [Demo 1](https://github.com/YiDaoCai/RemoteDesktop/raw/master/Demo/YiDaoCaiDemoWeek6.zip) <br>
-[Demo 2](https://github.com/YiDaoCai/RemoteDesktop/blob/master/Demo/YiDaoCaiDemoWeek7.zip) <br>
-[Demo 3](http://pan.baidu.com/s/1hswkKLY)
+[Demo 2](http://pan.baidu.com/s/1pKN1vq7) <br>
+[Demo 3](http://pan.baidu.com/s/1hswkKLY)<br>
+[Demo 4](http://pan.baidu.com/s/1dF60ZIT)<br>
 
 
 # 架构图
