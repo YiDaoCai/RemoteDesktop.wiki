@@ -7,7 +7,7 @@
 
 # Week 3<br>
 [Scrum Meeting Week 3 佘耿东](http://pan.baidu.com/s/1bpywG0Z)<br>
-[Scrum Meeting Week 3 王进琦](http://pan.baidu.com/s/1qXWlRUchttp://pan.baidu.com/s/1qXWlRUc)<br>
+[Scrum Meeting Week 3 王进琦](http://pan.baidu.com/s/1eSbqMOi)<br>
 [Scrum Meeting Week 3 周娜](http://pan.baidu.com/s/1hswk9fu)<br>
 [Scrum Meeting Week 3 钟永发](http://pan.baidu.com/s/1b0kXAI)<br>
 ***
