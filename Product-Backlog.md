@@ -3,7 +3,7 @@
 
 
 ### Users Case
-[用例图](http://a1.qpic.cn/psb?/V112N0542OR4Pe/N*5YoWJ*aVQZZ7vaFApsFeUAps2rguBROqHFMHFMX7k!/b/dHcBAAAAAAAA&bo=BgLLAQAAAAADAOs!&rf=viewer_4)
+[用例图](http://pan.baidu.com/s/1i48K0y5)
 
 ###功能描述及优先级
 [功能描述及优先级](http://pan.baidu.com/s/1nvcy4iP)
