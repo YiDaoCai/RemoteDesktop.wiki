@@ -38,13 +38,13 @@
 [Scrum Meeting Week 7 佘耿东](http://pan.baidu.com/s/1sl1rVZ3)<br>
 [Scrum Meeting Week 7 周娜](http://pan.baidu.com/s/1nvpULHv)<br>
 [Scrum Meeting Week 7 王进琦](http://pan.baidu.com/s/1hr91IdQ)<br>
-[Scrum Meeting Week 7 钟永发]http://pan.baidu.com/s/1mic0rag)<br>
+[Scrum Meeting Week 7 钟永发](http://pan.baidu.com/s/1mic0rag)<br>
 
 ***
 
 # Week 8<br>
 [Scrum Meeting Week 8 佘耿东](http://pan.baidu.com/s/1dFn32Rv)<br>
-[Scrum Meeting Week 8 王进琦](http://pan.baidu.com/s/1jHOruD4)
+[Scrum Meeting Week 8 王进琦](http://pan.baidu.com/s/1jHOruD4)<br>
 [Scrum Meeting Week 8 周娜](http://pan.baidu.com/s/1hsbmbZI)<br>
 [Scrum Meeting Week 8 钟永发](http://pan.baidu.com/s/1eRNJyRw)<br>
 
